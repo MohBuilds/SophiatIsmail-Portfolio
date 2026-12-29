@@ -1,6 +1,12 @@
-# Sophiat Ismail — Portfolio
+# Sophiat Ismail
 
-A Notion-inspired portfolio for a content strategist and writer specializing in health, wellness, and lifestyle content.
+**Health and wellness writing portfolio** · Patient guides, reproductive health explainers and lifestyle articles.
+
+![Sophiat Ismail’s editorial portfolio with a guide for editors](preview.jpg)
+
+[Run locally](#run-locally) · [Writing samples](dist/index.html) · [Filters and navigation](dist/app.js)
+
+An editor can start with a topic, filter the work samples and open a piece at its original publication. The portfolio uses plain HTML, CSS and JavaScript. The [publish settings](netlify.toml) point directly at the tracked site in `dist/`.
 
 ## Run locally
 
@@ -22,7 +28,6 @@ npm run check
 - `dist/style.css`: responsive layout and light/dark themes
 - `dist/app.js`: sample filters, navigation, and saved theme preference
 - `server.cjs`: local static preview server
-- `.openai/hosting.json`: private Sites hosting configuration
 
 The `dist` folder is ready to deploy as a static website. Fonts are served by Google Fonts, with local font fallbacks. Article links open their original publications or Google Docs. Contact links open the visitor's mail app.
 
@@ -39,6 +44,10 @@ Connect this GitHub repository and deploy the `main` branch. The root `netlify.t
 
 No framework, environment variables, functions, or running Node server are required. `npm run build` validates the existing static files and their local asset links; it does not generate another output directory. Keep `dist` tracked in Git.
 
-For an existing Netlify project, make sure its repository is `MohBuilds/soffiyah-PR`, its production branch is `main`, and any package directory is blank. Redeploy the latest commit after this configuration is pushed. Do not use `npm start` as the build command.
+For an existing Netlify project, make sure its repository is `MohBuilds/Sophiat_Ismail_Portfolio`, its production branch is `main`, and any package directory is blank. Redeploy the latest commit after this configuration is pushed. Do not use `npm start` as the build command.
 
 For manual drag-and-drop deployment, upload the **dist folder**, or a ZIP containing `index.html`, `style.css`, and `app.js` directly at its root. Uploading the repository root would put the homepage in the wrong location.
+
+---
+
+[**Explore MohBuilds**](https://github.com/MohBuilds) · [Muhammad Yekini](https://myekini.vercel.app/)
