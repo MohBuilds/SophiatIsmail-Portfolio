@@ -44,7 +44,7 @@ Connect this GitHub repository and deploy the `main` branch. The root `netlify.t
 
 No framework, environment variables, functions, or running Node server are required. `npm run build` validates the existing static files and their local asset links; it does not generate another output directory. Keep `dist` tracked in Git.
 
-For an existing Netlify project, make sure its repository is `MohBuilds/Sophiat_Ismail_Portfolio`, its production branch is `main`, and any package directory is blank. Redeploy the latest commit after this configuration is pushed. Do not use `npm start` as the build command.
+For an existing Netlify project, make sure its repository is `MohBuilds/SophiatIsmailPortfolio`, its production branch is `main`, and any package directory is blank. Redeploy the latest commit after this configuration is pushed. Do not use `npm start` as the build command.
 
 For manual drag-and-drop deployment, upload the **dist folder**, or a ZIP containing `index.html`, `style.css`, and `app.js` directly at its root. Uploading the repository root would put the homepage in the wrong location.
 
